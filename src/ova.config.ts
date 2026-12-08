@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Compreender a estrutura hierárquica do sistema de arquivos.",
     "Localizar arquivos com comandos de navegação.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",

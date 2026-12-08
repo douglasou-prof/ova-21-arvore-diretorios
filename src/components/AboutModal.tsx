@@ -118,8 +118,7 @@ export function AboutModal({ open, onClose }: Props) {
           </div>
 
           <p className="text-xs leading-relaxed text-slate-500">
-            Produção didático-tecnológica individual desenvolvida para o Curso Técnico em Informática Integrado ao
-            Ensino Médio do IFPR, no contexto do RSC III (Resolução CONSUP/IFPR nº 63/2022, item 20-n). Aplicação 100%
+            Produção didático-tecnológica individual desenvolvida para uso nos cursos de informática do IFPR. Aplicação 100%
             client-side, sem backend ou APIs pagas.
           </p>
         </div>
